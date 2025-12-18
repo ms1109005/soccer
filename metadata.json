@@ -1,0 +1,7 @@
+{
+  "name": "Devil's Soccer Verviers - Booking Platform",
+  "description": "A professional reservation system for Devil's Soccer indoor football complex in Verviers, featuring real-time booking, secure payment simulation, and an administrative dashboard.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
